@@ -1,0 +1,25 @@
+{
+  "name": "ai-knowledge-inbox-backend",
+  "version": "1.0.0",
+  "description": "Backend for the AI Knowledge Inbox: content ingestion + RAG over saved notes/URLs.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsdom": "^25.0.1",
+    "pino": "^9.4.0",
+    "pino-http": "^10.2.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
